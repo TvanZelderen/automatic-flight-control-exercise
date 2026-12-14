@@ -17,7 +17,7 @@ clear; setup_f16;
 %% Trim aircraft to desired altitude and velocity
 
 % Edit these settings. Fidelity: 0 = low, 1 = high.
-velocity = 500;          % ft/s
+velocity = 600;          % ft/s
 altitude = 10000;        % ft
 fidelity = 0;
 

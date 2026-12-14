@@ -5,12 +5,12 @@ setup_f16;
 velocity = 500;          % ft/s
 altitude = 10000;        % ft
 fidelity = 0;
-stopTime = 5;            % s
-elevatorDoublet = 0;     % deg; try 0.5 for a small elevator disturbance.
-aileronDoublet = 0;      % deg
+stopTime = 30;            % s
+elevatorDoublet = 0.5;     % deg; try 0.5 for a small elevator disturbance.
+aileronDoublet = 12;      % deg
 rudderDoublet = 0;       % deg
 showPlots = true;
-showReplay = false;     % Optional replay after numerical simulation.
+showReplay = true;     % Optional replay after numerical simulation.
 
 trim = f16_trim(velocity,altitude,fidelity,'level');
 assert(trim.accepted,'F16:TrimRejected','Simulation requires an accepted trim.');
